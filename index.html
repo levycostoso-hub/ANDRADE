@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Levi Andrade | Desenvolvedor</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background: #0b0614;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+header {
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #30203e;
+}
+.logo {
+  color: #e69aff;
+  font-size: 23px;
+  font-weight: bold;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+}
+.hero {
+  padding: 100px 8%;
+  background: radial-gradient(circle at 80% 40%, #55216f, #0b0614 55%);
+}
+.hero small {
+  color: #e69aff;
+  letter-spacing: 3px;
+}
+h1 {
+  font-size: clamp(38px, 7vw, 65px);
+  margin: 25px 0;
+}
+h1 span {
+  color: #df8cff;
+}
+.hero p, .card p, .about p {
+  color: #c3b6ce;
+  line-height: 1.8;
+}
+.btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 15px 25px;
+  background: #c45de9;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
+section {
+  padding: 65px 8%;
+}
+h2 {
+  color: #e69aff;
+  margin-bottom: 30px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: linear-gradient(145deg, #241331, #120b1c);
+  border: 1px solid #54316b;
+  padding: 25px;
+  border-radius: 15px;
+}
+.card h3 {
+  color: #e69aff;
+  margin-bottom: 15px;
+}
+.about {
+  background: #140c20;
+}
+footer {
+  text-align: center;
+  padding: 35px;
+  color: #a995b7;
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">LA.</div>
+  <nav>
+    <a href="#inicio">INÍCIO</a>
+    <a href="#projetos">PROJETOS</a>
+    <a href="#sobre">SOBRE</a>
+  </nav>
+</header>
+
+<main>
+  <div class="hero" id="inicio">
+    <small>ESTUDANTE DE PROGRAMAÇÃO</small>
+    <h1>Olá, sou <span>Levi Andrade.</span></h1>
+    <p>Explorando o mundo da tecnologia, programação e desenvolvimento de sistemas. Transformando ideias em projetos.</p>
+    <a class="btn" href="#projetos">Conheça meus projetos</a>
+  </div>
+
+  <section id="projetos">
+    <h2>Projetos em destaque</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Meu Servidor</h3>
+        <p>Meu primeiro servidor desenvolvido com Python.</p>
+      </div>
+      <div class="card">
+        <h3>Desenvolvimento Web</h3>
+        <p>Aprendendo HTML e CSS para criar sites.</p>
+      </div>
+      <div class="card">
+        <h3>Projetos Python</h3>
+        <p>Experimentos e programas desenvolvidos em Python.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="sobre">
+    <h2>Sobre mim</h2>
+    <p>Sou Levi Andrade, estudante de programação. Meu objetivo é me tornar um desenvolvedor profissional e criar minhas próprias tecnologias.</p>
+  </section>
+</main>
+
+<footer>
+  Desenvolvido por Levi Andrade | 2026
+</footer>
+</body>
+</html>
